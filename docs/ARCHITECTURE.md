@@ -233,6 +233,8 @@ node scripts/importCards.mjs path/to/cards.csv
 
 The script fails loudly on invalid XP values or unresolved lookup names. It requires both Supabase URL and service-role credentials.
 
+To export the current `cards_flat` view for analysis, run `npm run db:export-cards`. It writes `cards.json` and `cards.csv` under `data/exports/` by default and reads at most 1,000 rows per Supabase query. It uses the anon key when available, respecting RLS, and otherwise may use the server-only service-role key. Image paths/URLs are exported as references; artwork is not downloaded.
+
 ## Common Development Workflows
 
 ### Add or change a public route

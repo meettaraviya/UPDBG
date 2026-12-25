@@ -78,6 +78,20 @@ node scripts/importCards.mjs data/cards_import.csv
 
 The script expects `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` and writes to the `cards`, lookup, and join tables described in [the architecture guide](docs/ARCHITECTURE.md).
 
+To export the current card catalog from the `cards_flat` view into structured JSON and CSV:
+
+```bash
+npm run db:export-cards
+```
+
+The export is written to `data/exports/cards.json` and `data/exports/cards.csv` by default. Pass an output directory after `--` to change it:
+
+```bash
+npm run db:export-cards -- path/to/output
+```
+
+The exporter reads up to 1,000 cards per Supabase query and retains image paths/URLs as data references; it does not download card artwork. It prefers the public anon key and respects Supabase RLS, falling back to the server-only service-role key if configured.
+
 ## Repository Customization
 
 Project-local Copilot guidance is stored in:
@@ -98,6 +112,7 @@ npm run check:env
 
 - [Architecture and code guide](docs/ARCHITECTURE.md)
 - [Game rules and mechanics guide](docs/GAME_RULES.md)
+- [Card layout schema](docs/CARD_LAYOUT_SCHEMA.md)
 - [Public and admin route map](docs/ARCHITECTURE.md#route-map)
 - [Supabase and asset integrations](docs/ARCHITECTURE.md#data-and-integrations)
 - [Contributing to cards or articles](docs/ARCHITECTURE.md#common-development-workflows)

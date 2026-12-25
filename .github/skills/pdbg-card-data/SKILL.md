@@ -26,6 +26,15 @@ npm run db:import-cards -- path/to/cards.csv
 
 The import script upserts `cards`, lookup tables, and join rows. It must fail loudly on invalid XP or unresolved lookup names.
 
+## Export
+
+```bash
+npm run db:export-cards
+```
+
+This reads `cards_flat` in ordered pages of 1,000 rows and writes JSON and CSV under `data/exports/`. It preserves image paths as references and does not download artwork.
+Use the anon key where RLS permits the read; keep any service-role key server-side.
+
 ## Caching
 
 - Browser card filtering should continue to hit `/api/cards`.

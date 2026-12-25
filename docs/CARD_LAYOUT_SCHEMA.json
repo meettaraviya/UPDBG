@@ -1,0 +1,72 @@
+{
+  "coordinate_system": {
+    "origin": "top-left",
+    "units": "normalized fractions of source image dimensions",
+    "box_format": ["x", "y", "width", "height"],
+    "bounds": [0, 1]
+  },
+  "templates": {
+    "trainer": {
+      "classification": {
+        "primary_type": "Trainer"
+      },
+      "image_regions": {
+        "trainer_type_banner": [0.09, 0.07, 0.82, 0.1],
+        "title_and_set_code": [0.1, 0.17, 0.8, 0.06],
+        "trainer_portrait": [0.1, 0.235, 0.8, 0.45],
+        "ability_text": [0.1, 0.7, 0.8, 0.23]
+      }
+    },
+    "deck_card": {
+      "classification": {
+        "primary_type": "any non-Trainer card type"
+      },
+      "image_regions": {
+        "title": [0, 0, 1, 0.125],
+        "art": [0, 0.133, 1, 0.502],
+        "type_and_set_strip": [0, 0.635, 1, 0.06],
+        "effect_text": [0.03, 0.7, 0.94, 0.18],
+        "xp_and_symbol_footer": [0, 0.88, 1, 0.12]
+      }
+    },
+    "mythical_pokemon": {
+      "inherits": "deck_card",
+      "classification": {
+        "primary_type": "Pokemon",
+        "subtype": "Mythical"
+      },
+      "distinguishing_feature": "The type strip identifies Mythical Pokemon; the card uses the deck-card geometry."
+    }
+  },
+  "data_fields": {
+    "trainer": [
+      "card_id",
+      "trainer_name",
+      "set_code",
+      "trainer_portrait_path",
+      "ability_text"
+    ],
+    "deck_card": [
+      "card_id",
+      "name",
+      "set_code",
+      "card_type",
+      "subtypes",
+      "art_path",
+      "effect_text",
+      "xp_value"
+    ],
+    "xp_value_notes": {
+      "blank": "Use for variable XP or when no numeric value is shown.",
+      "fixed_or_negative": "Keep the displayed signed numeric value."
+    }
+  },
+  "provenance": {
+    "basis": [
+      "Public card detail pages and images for a Trainer, regular Pokemon, and Mythical Pokemon sample.",
+      "Text-view cards expose type/subtype and effect data as text."
+    ],
+    "precision": "Approximate normalized crop regions, not a verified per-set template specification.",
+    "restriction": "Verify each generation/template locally before applying crops to licensed or owner-provided source images."
+  }
+}
