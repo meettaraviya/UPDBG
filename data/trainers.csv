@@ -1,0 +1,133 @@
+﻿trainer_id,trainer_name,trainer_game_version,trainer_effect
+PDB-013,Ash,[PDB],You start the game with Ash's Pikachu in your deck.
+PDB-016,Bill,[PDB],You start the game with Bill's Abra in your deck.
+PDB-019,Brock,[PDB],You start the game with Brock's Onix in your deck.
+PDB-038,Gary,[PDB],You go first. You start the game with Gary's Squirtle in your deck.
+PDB-072,Misty,[PDB],You start the game with Misty's Staryu in your deck.
+PDB-078,Nurse Joy,[PDB],You start the game with Nurse Joy's Chansey in your deck.
+PDB-080,Officer Jenny,[PDB],You start the game with Officer Jenny's Growlithe in your deck.
+PDB-092,Professor Oak,[PDB],You start the game with Professor Oak's Pokedex in your deck.
+GLI-001,Blaine,[GLI],You start the game with Blaine's Arcanine in your deck.
+GLI-003,Brock,[GLI],You start the game with Brock's Golem in your deck.
+GLI-018,Erika,[GLI],You start the game with Erika's Vileplume in your deck.
+GLI-021,Giovanni,[GLI],You start the game with Giovanni's Nidoking in your deck.
+GLI-023,Koga,[GLI],You start the game with Koga's Venomoth in your deck.
+GLI-026,Lt. Surge,[GLI],You go first. You start the game with Lt. Surge's Raichu in your deck.
+GLI-028,Misty,[GLI],You start the game with Misty's Golduck in your deck.
+GLI-030,Sabrina,[GLI],You start the game with Sabrina's Jynx in your deck.
+JOJ-002,Ash,[JOJ],"At the end of each of your turns, if you bought or gained a Challenge this turn, draw a card."
+JOJ-004,Brock,[JOJ],"Once during each of your turns, if you have played two or more different Pokemon this turn, gain + Energy."
+JOJ-036,Kurt,[JOJ],"During each of your turns, Items in the Route cost one less to buy or gain."
+JOJ-048,Misty,[JOJ],"Once during each of your turns, you may discard two cards. If you do, each opponent discards card."
+JOJ-050,Mr. Pokemon,[JOJ],"Once during each of your turns, you may discard a card. If you do, the next Pokemon you buy, gain or Evolve this turn costs one less."
+JOJ-065,Professor Elm,[JOJ],"Once during each of your turns, you may discard two cards. If you do, draw a card."
+JOJ-072,Ritchie,[JOJ],"You go first. When an opponent gains a Challenge card, you may draw a card."
+JOJ-099,Tracey,[JOJ],"At the start of each of your turns, reveal the top card of the Main Deck. You may buy or gain that card as if it were in the Route."
+GLJ-002,Bugsy,[GLJ],You start the game with Bugsy's Scizor in your deck.
+GLJ-014,Chuck,[GLJ],You start the game with Chuck's Primeape in your deck.
+GLJ-016,Clair,[GLJ],You start the game with Clair's Kingdra in your deck.
+GLJ-019,Falkner,[GLJ],You start the game with Falkner's Pidgeot in your deck.
+GLJ-022,Jasmine,[GLJ],You start the game with Jasmine's Steelix in your deck.
+GLJ-026,Morty,[GLJ],You start the game with Morty's Gengar in your deck.
+GLJ-029,Pryce,[GLJ],You start the game with Pryce's Dewgong in your deck.
+GLJ-033,Whitney,[GLJ],You start the game with Whitney's Miltank in your deck.
+THC-004,Ash,[THC],"Once during each of your turns, if an Attack you control is not avoided by at least one opponent gain +1 Energy."
+THC-011,Brendan,[THC],"At the start of each of your turns, you may discard a card. If you do, put an Item from you discard pile on top of your deck."
+THC-012,Brock,[THC],"At the start of each of your turns, you may discard two cards. If you do, may destroy a Status Condition you control in play or in your discard pile."
+THC-055,Max,[THC],"Once during each of your turns, you may reveal the top card of your deck. You may discard it."
+THC-056,May,[THC],"While you control at least four different cards types in play, all cards in the Route cost you tw less to buy or gain."
+THC-070,Professor Birch,[THC],"When any player Evolves a Pokemon, you may discard a card. If you do, draw a card."
+THC-084,Scott,[THC],"You go first. When any player gains a Challenge, you may draw a card."
+THC-091,Solana,[THC],"At the start of each of your turns, you may discard two cards. If you do, put a Pokemon with cost or less from your discard pile into your hand."
+TSR-003,Ash,[TSR],Pokemon you control in play cost one less to Evolve.
+TSR-008,Barry,[TSR],"Once during each of your turns, when you play a Pokemon with cost 4 or more, gain +1 Energy."
+TSR-012,Brock,[TSR],"Once during each of your turns, you may discard a Pokemon. If you do, you may destroy a Status Condition you control in play, in your discard pile, or under this."
+TSR-034,Dawn,[TSR],"Once during each of your turns, if you control three different card types in play, gain +1 Energy If you control four or more different card types in play, gain an additional +1 Energy."
+TSR-080,Looker,[TSR],"You may avoid all Encounter Attacks. Once during each of your turns, if an Encounter with the Tea Galactic Symbol is in the Route, gain +3 Energy."
+TSR-089,Paul,[TSR],"Once during each of your turns, you may destroy a card in the Route. If you do, add the top card of the Main Deck to the Route."
+TSR-093,Pokemon Hunter J,[TSR],"At the start of each of your turns, you may put a Pokemon from your hand or discard pile under this. If you do, gain +2 Energy."
+TSR-096,Professor Rowan,[TSR],"During each player's turn, when any player Evolves a Pokemon, you may put a card with cost two or less from your discard pile into your hand."
+GLS-004,Byron,[GLS],You start the game with Byron's Bastiodon in your deck.
+GLS-006,Candice,[GLS],You start the game with Candice's Abomasnow in your deck.
+GLS-018,Crasher Wake,[GLS],You start the game with Crasher Wake's Floatzel in your deck.
+GLS-020,Fantina,[GLS],You start the game with Fantina's Drifblim in your deck.
+GLS-022,Gardenia,[GLS],You start the game with Gardenia's Roserade in your deck.
+GLS-027,Maylene,[GLS],You start the game with Maylene's Lucario in your deck.
+GLS-030,Roark,[GLS],You start the game with Roark's Rampardos in your deck.
+GLS-033,Volkner,[GLS],You start the game with Volkner's Luxray in your deck.
+AIU-001,Alexa,[AIU],You start the game with Alexa's Gogoat in your deck.
+AIU-006,Ash,[AIU],You go first. You start the game with Ash's Scraggy in your deck.
+AIU-015,Cameron,[AIU],You start the game with Cameron's Ferrothorn in your deck.
+AIU-019,Cilan,[AIU],You start the game with Cilan's Pansage in your deck.
+AIU-049,Iris,[AIU],You start the game with Iris's Druddigon in your deck.
+AIU-067,N,[AIU],You start the game with N's Alomomola in your deck.
+AIU-088,Stephan,[AIU],You start the game with Stephan's Sawk in your deck.
+AIU-113,Trip,[AIU],You start the game with Trip's Frillish in your deck.
+GLU-003,Burgh,[GLU],You start the game with Burgh's Leavanny in your deck.
+GLU-015,Cheren,[GLU],You start the game with Cheren's Herdier in your deck.
+GLU-017,Clay,[GLU],You start the game with Clay's Krokorok in your deck.
+GLU-020,Drayden,[GLU],You start the game with Drayden's Haxorus in your deck.
+GLU-022,Elesa,[GLU],You start the game with Elesa's Zebstrika in your deck.
+GLU-026,Marlon,[GLU],You start the game with Marlon's Jellicent in your deck.
+GLU-029,Roxie,[GLU],You start the game with Roxie's Garbodor in your deck.
+GLU-031,Skyla,[GLU],You start the game with Skyla's Swanna in your deck.
+KAQ-006,Alain,[KAQ],"The first Mega Evolved Pokemon you buy or gain this game costs two less. At the end of the game, i you have four or more Mega Evolved Pokemon, gain 2 XP."
+KAQ-008,Ash,[KAQ],"Once during each of your turns, you may pay 4 Energy. If you do, put a Pokemon with cost 7 or les from your discard pile into your hand."
+KAQ-012,Bonnie,[KAQ],"At the start of each of your turns, you may put a Pokemon from your hand under this. If you do gain +3 Energy."
+KAQ-023,Clemont,[KAQ],"Once during each of your turns, if you have played two or more different Items, draw a card."
+KAQ-103,Serena,[KAQ],"At the start of each of your turns, you may discard an Item. If you do, you may put a Pokemon wit cost 5 or less from your discard pile into your hand."
+KAQ-104,Shauna,[KAQ],"Once during each of your turns, you may discard a card and pay 1 Energy. If you do, draw a card"
+KAQ-112,Tierno,[KAQ],Defense: You may discard a Pokemon from your hand to avoid an Attack.
+KAQ-124,Trevor,[KAQ],"At the end of the game, if you have twelve or more differently named Pokemon, gain 5 XP."
+GLK-011,Clemont,[GLK],You start the game with Clemont's Heliolisk in your deck.
+GLK-016,Grant,[GLK],You start the game with Grant's Tyrunt in your deck.
+GLK-019,Korrina,[GLK],You start the game with Korrina's Mienfoo in your deck.
+GLK-022,Olympia,[GLK],You start the game with Olympia's Meowstic in your deck.
+GLK-025,Ramos,[GLK],You start the game with Ramos's Gogoat in your deck.
+GLK-029,Valerie,[GLK],You start the game with Valerie's Spritzee in your deck.
+GLK-031,Viola,[GLK],You start the game with Viola's Vivillon in your deck.
+GLK-033,Wulfric,[GLK],You start the game with Wulfric's Cryogonal in your deck.
+S&M-020,Ash,[S&M],You start the game with Rotom Pokedex in your deck.
+S&M-040,Gladion,[S&M],You start the game with Type: Null in your deck.
+S&M-047,Hau,[S&M],"Before starting the game, choose either Rowlet, Litten, or Popplio. You start the game with the chosen card in your deck."
+S&M-057,Lillie,[S&M],You start the game with Cosmog in your deck.
+S&M-070,Moon,[S&M],"Before starting the game, choose either Rowlet, Litten, or Popplio. You start the game with the chosen card in your deck."
+S&M-091,Professor Kukui,[S&M],You start the game with Rockruff in your deck.
+S&M-099,Samson Oak,[S&M],You start the game with Komala in your deck.
+S&M-106,Sun,[S&M],"Before starting the game, choose either Rowlet, Litten, or Popplio. You start the game with the chosen card in your deck."
+WCS-001,Ace Trainer Rob,[WCS],You start the game with Ace Trainer Rob's Duskull in your deck.
+WCS-003,Ace Trainer,[WCS],You may ignore the restriction text on all ACE SPECs. ACE SPECs in the Route cost you two less t buy or gain.
+WCS-004,Ball Guy,[WCS],You start the game with Poke Ball and Great Ball in your deck.
+WCS-005,Bebe,[WCS],"At the end of each of your turns, draw an additional card, then put a card from your hand on top of your deck."
+WCS-007,Blue,[WCS],"You go first. Challenges cost you one less to buy. At the end of the game, gain 1 XP for each Challenge you have."
+WCS-009,Brigette,[WCS],"At the start of each of your turns, you may put any number of Pokemon from the Route on the bottom of the Main Deck, then refill the Route."
+WCS-011,Brodie,[WCS],You start the game with Brodie's Ditto in your deck.
+WCS-013,Buck,[WCS],"Once during each player's turn, when you avoid an Attack, you may draw a card."
+WCS-016,Cassius,[WCS],"When a card or Trainer effect you do not control discards a card from your hand or deck, you ma put it on top of your deck."
+WCS-019,Celio,[WCS],"At the start of each of your turns, you may put the lowest XP value card from your discard pile into your hand (* counts as 3)."
+WCS-029,Channeler,[WCS],You start the game with Pokemon Tower in your deck.
+WCS-033,Detective Pikachu,[WCS],You start the game with Scout in your deck and Coffee Break and Brilliant Deduction on top of this
+WCS-035,Dulse,[WCS],"The first time another player destroys a card each turn, you may discard a card. If you do, draw card."
+WCS-036,Duplica,[WCS],You start the game with Duplica's Ditto in your deck.
+WCS-046,Gatekeeper Webster,[WCS],"The first time an opponent draws a card during their Start Phase or Main Phase, that player discards a card."
+WCS-047,Goh,[WCS],"You go first. When you buy or gain a card from the Route, you may add the top card of the Main Deck to the Route."
+WCS-051,Hala,[WCS],You start the game with Z-Power Ring in play.
+WCS-053,Karena,[WCS],You start the game with Pokemon Day Care in play.
+WCS-055,Lanette,[WCS],"Each time you would shuffle your discard pile into your deck, you may leave one of those cards i your discard pile."
+WCS-058,Lawrence III,[WCS],"During each of your turns, Legendary Pokemon and Mythical Pokemon cost one less to buy or gain. A the end of the game, gain 1 XP for each Legendary and each Mythical Pokemon you have."
+WCS-071,Meowth,[WCS],The first Pokemon you buy or gain each turn costs one less.
+WCS-073,Molayne,[WCS],You may put any cards with cost 5 or less that you buy or gain from the Route on the bottom of you deck.
+WCS-074,Move Tutor,[WCS],"Once during each of your turns, you may swap a TM / HM or Move from your hand or discard pile for TM / HM or Move in the Route."
+WCS-076,Phyco,[WCS],"At the start of each of your turns, you may destroy a card with cost 1 or more in your hand or discard pile. If you do, gain +2 Energy and draw a card."
+WCS-077,Poacher Amer,[WCS],"At the start of each of your turns, you may destroy a Pokemon under this. If you do, gain + Energy."
+WCS-085,Professor Burnet,[WCS],The first Ultra Beast Pokemon you buy or gain this game costs three less.
+WCS-086,Professor Hastings,[WCS],You start the game with Capture Styler in your deck.
+WCS-087,Professor Magnolia,[WCS],"Once during each of your turns, you may discard a Pokemon with the MAX Symbol. If you do, draw three cards."
+WCS-088,Professor Sycamore,[WCS],You may ignore the restriction text on all Mega Evolved Pokemon.
+WCS-089,Professor Willow,[WCS],You start the game with Meltan in your deck.
+WCS-090,Researcher Oleana,[WCS],You start the game with Dynamax Band in play.
+WCS-091,Robert,[WCS],You start the game with Robert's Milotic in your deck.
+WCS-099,Soliera,[WCS],"The first time you destroy a card in your hand or discard pile each turn, you may put the top car of your deck into your hand."
+WCS-101,Steven Stone,[WCS],"You start the game with Mega Stone in play. At the start of each of your turns, you may put an number of cards from the Extra Zone on the bottom of the Extra Stack, then refill the Extra Zone"
+WCS-106,Wilma,[WCS],"During each of your turns, TM / HMs and Moves in the Route cost one less to buy or gain."
+WCS-114,Zossie,[WCS],"When you destroy a card in your hand or discard pile, gain +1 Energy."
